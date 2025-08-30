@@ -1,0 +1,28 @@
+# Skip pyc , log, env files and eenv folder
+__pycache__/
+*.pyc
+*.pyo   
+*.pyd
+*.log
+.env
+.eenv/
+# Skip IDE specific files
+.vscode/
+.idea/
+# Skip system files
+.DS_Store
+Thumbs.db
+# Skip database files
+*.sqlite3
+# Skip virtual environment folder
+venv/
+env/
+.venv/
+ENV/
+# Skip Jupyter Notebook checkpoints
+.ipynb_checkpoints
+# Skip coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
